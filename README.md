@@ -1,16 +1,37 @@
-# React + Vite
+# TaskSpace – Application To-Do List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Réalisé par : Youssef Bennouna**
 
-Currently, two official plugins are available:
+## Présentation du projet
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+TaskSpace est une application web développée avec React.js permettant aux utilisateurs d'organiser leurs tâches quotidiennes et de suivre leur productivité à travers une interface moderne, intuitive et responsive.
 
-## React Compiler
+## Fonctionnalités principales
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Inscription et connexion des utilisateurs.
+- Validation des adresses email et des mots de passe.
+- Hachage des mots de passe avec PBKDF2.
+- Ajout et modification de la photo de profil.
+- Ajout, modification et suppression des tâches.
+- Gestion des tâches terminées à l'aide de cases à cocher.
+- Recherche et filtrage des tâches.
+- Tableau de bord avec statistiques et barre de progression dynamique.
+- Personnalisation de l'interface avec cinq thèmes, dont les modes clair et sombre.
+- Gestion du profil et déconnexion.
+- Sauvegarde locale des comptes et des tâches.
 
-## Expanding the ESLint configuration
+## Technologies utilisées
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript et JSX
+- HTML5 et CSS3
+- Vite
+- Hooks useState et useEffect
+- LocalStorage et SessionStorage
+- Git et GitHub
+
+## Objectif pédagogique
+
+Ce projet permet de mettre en pratique les notions étudiées en React.js, notamment la gestion des états, les formulaires, les événements, le rendu conditionnel et la persistance des données.
+
+L'application est réalisée principalement en Frontend, avec une authentification locale à des fins pédagogiques.
